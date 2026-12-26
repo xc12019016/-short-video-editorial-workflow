@@ -27,6 +27,24 @@ Most AI short-video failures are not generation failures. They are editorial fai
 
 Solo creators and small teams using AI video generators who keep shipping technically fine clips that nobody finishes. No specific tool is required; the gates work with any generator, editor and platform.
 
+## Quick start
+
+1. Copy `templates/topic-package.md` for your next video and fill every field before generating anything.
+2. Generate against the locked contract in `docs/workflow.md`.
+3. Run `docs/acceptance-checklist.md` on the exact file you will publish.
+4. Confirm the whole package with `templates/publish-package.md`, then publish.
+
+## Roadmap
+
+- [ ] More worked examples (product demo, talking head, travel)
+- [ ] Platform notes: Douyin / TikTok / Reels music and AI-label routes
+- [ ] Chinese translation of docs and templates
+- [ ] A printable one-page acceptance card
+
+## Contributing
+
+See `CONTRIBUTING.md`. Maintained by [@xc12019016](https://github.com/xc12019016); issues and PRs reviewed weekly.
+
 ## License
 
 MIT — see `LICENSE`.
